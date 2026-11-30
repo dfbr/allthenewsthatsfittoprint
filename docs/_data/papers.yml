@@ -1,3 +1,58 @@
+- date: '2026-11-30'
+  img_url: /covers/i_paper/2026-11-30.jpg
+  paper: i_paper
+  paper_display: i paper
+  versions:
+  - /covers/i_paper/2026-11-30.jpg
+- date: '2026-11-30'
+  img_url: /covers/i/2026-11-30.jpg
+  paper: i
+  paper_display: i
+  versions:
+  - /covers/i/2026-11-30_v1.jpg
+  - /covers/i/2026-11-30.jpg
+- date: '2026-11-30'
+  img_url: /covers/The_Times/2026-11-30.jpg
+  paper: The_Times
+  paper_display: The Times
+  versions:
+  - /covers/The_Times/2026-11-30.jpg
+- date: '2026-11-30'
+  img_url: /covers/The_Independent/2026-11-30.jpg
+  paper: The_Independent
+  paper_display: The Independent
+  versions:
+  - /covers/The_Independent/2026-11-30.jpg
+- date: '2026-11-30'
+  img_url: /covers/The_Daily_Telegraph/2026-11-30.jpg
+  paper: The_Daily_Telegraph
+  paper_display: The Daily Telegraph
+  versions:
+  - /covers/The_Daily_Telegraph/2026-11-30.jpg
+- date: '2026-11-30'
+  img_url: /covers/Telegraph/2026-11-30.jpg
+  paper: Telegraph
+  paper_display: Telegraph
+  versions:
+  - /covers/Telegraph/2026-11-30.jpg
+- date: '2026-11-30'
+  img_url: /covers/Mirror/2026-11-30.jpg
+  paper: Mirror
+  paper_display: Mirror
+  versions:
+  - /covers/Mirror/2026-11-30.jpg
+- date: '2026-11-30'
+  img_url: /covers/FT/2026-11-30.jpg
+  paper: FT
+  paper_display: FT
+  versions:
+  - /covers/FT/2026-11-30.jpg
+- date: '2026-11-30'
+  img_url: /covers/Daily_Mail/2026-11-30.jpg
+  paper: Daily_Mail
+  paper_display: Daily Mail
+  versions:
+  - /covers/Daily_Mail/2026-11-30.jpg
 - date: '2026-11-29'
   img_url: /covers/UK_National_Paper/2026-11-29.jpg
   paper: UK_National_Paper
