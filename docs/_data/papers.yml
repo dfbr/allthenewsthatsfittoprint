@@ -1,3 +1,9 @@
+- date: '2026-12-15'
+  img_url: /covers/UK_National_Paper/2026-12-15.jpg
+  paper: UK_National_Paper
+  paper_display: UK National Paper
+  versions:
+  - /covers/UK_National_Paper/2026-12-15.jpg
 - date: '2026-12-14'
   img_url: /covers/i_paper/2026-12-14.jpg
   paper: i_paper
