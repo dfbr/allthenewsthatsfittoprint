@@ -5,6 +5,12 @@
   versions:
   - /covers/i_paper/2026-12-17.jpg
 - date: '2026-12-17'
+  img_url: /covers/i/2026-12-17.jpg
+  paper: i
+  paper_display: i
+  versions:
+  - /covers/i/2026-12-17.jpg
+- date: '2026-12-17'
   img_url: /covers/The_Times/2026-12-17.jpg
   paper: The_Times
   paper_display: The Times
